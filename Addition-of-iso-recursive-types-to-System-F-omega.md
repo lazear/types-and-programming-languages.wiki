@@ -77,3 +77,4 @@ type Tree = ΛA::*. μ TreeF. Leaf A | TreeF (A, A)
 - https://mail.haskell.org/pipermail/haskell-cafe/2008-January/038580.html (Same poster as above)
 - https://www.seas.upenn.edu/~sweirich/papers/lx/lxpaper.pdf (seems useful)
 - http://flint.cs.yale.edu/flint/publications/collins02-ita-tr.pdf
+- https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?article=3088&context=open_access_etds (possibly the most useful)
