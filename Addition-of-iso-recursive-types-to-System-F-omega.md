@@ -68,5 +68,6 @@ We apply a type (`Nat`), but
 ### Resources:
 - http://lists.seas.upenn.edu/pipermail/types-list/2011/001525.html
 - http://lists.seas.upenn.edu/pipermail/types-list/2008/001183.html (spot on on the same problem, very useful links)
+- https://mail.haskell.org/pipermail/haskell-cafe/2008-January/038580.html (Same poster as above)
 - https://www.seas.upenn.edu/~sweirich/papers/lx/lxpaper.pdf (seems useful)
 - http://flint.cs.yale.edu/flint/publications/collins02-ita-tr.pdf
