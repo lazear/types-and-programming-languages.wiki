@@ -63,3 +63,8 @@ We apply a type (`Nat`), but
 ```Haskell
 μ Inner. Cons(Nat, Inner Nat) | Nil
 ```
+
+
+### Resources:
+- http://lists.seas.upenn.edu/pipermail/types-list/2011/001525.html
+- http://lists.seas.upenn.edu/pipermail/types-list/2008/001183.html
