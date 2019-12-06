@@ -51,17 +51,23 @@ The first pass is to represent this as a recursive type with a type operator:
 
 If we apply a unfold first, we yield the following. We will have to repeatedly apply a type (say, `Nat`)
 ```Haskell
-\A :: *. Cons(A, μ List. \A :: *. Cons (A, List A) | Nil) | Nil
+ΛA :: *. Cons(A, μ List. \A :: *. Cons (A, List A) | Nil) | Nil
 ```
 
 What if we represent this first as a type operator with a body that is a recursive type?
 ```Haskell
-type List = \A::*. μ Inner. Cons(A, Inner) | Nil
+type List = ΛA::*. μ ListF. Cons(A, ListF) | Nil
+```
+```Haskell
+μ ListF. Cons(Nat, ListF) | Nil
 ```
 
-We apply a type (`Nat`), but 
-```Haskell
-μ Inner. Cons(Nat, Inner Nat) | Nil
+This works, but it won't work for a perfect tree
+```
+type Tree a = Leaf a | Tree (a, a)
+
+type Tree = ΛA::*. μ TreeF. Leaf A | TreeF (A, A)
+=> μ TreeF. Leaf Nat | TreeF (Nat, Nat)
 ```
 
 
